@@ -1,0 +1,3 @@
+full_name,email,phone,current_company,current_title,city,region,country,years_experience,skills,linkedin_url,notes
+Asha Patel,asha.patel@gmail.com,(415) 555-0182,Northwind Analytics,Senior Data Engineer,San Francisco,CA,US,7,Python;SQL;Airflow;dbt,https://linkedin.com/in/ashapatel,Referred by James; open to remote
+Marcus Lee,marcus.lee@outlook.com,,Vertex Systems,Backend Engineer,Austin,TX,US,4,Go;PostgreSQL;Docker,https://linkedin.com/in/marcuslee,

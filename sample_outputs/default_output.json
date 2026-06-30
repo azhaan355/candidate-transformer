@@ -1,0 +1,225 @@
+[
+  {
+    "candidate_id": "311288041d9e60c5",
+    "full_name": "Asha Patel",
+    "emails": [
+      "asha.patel@gmail.com"
+    ],
+    "phones": [
+      "+14155550182"
+    ],
+    "location": {
+      "city": "San Francisco",
+      "region": "CA",
+      "country": "US"
+    },
+    "links": [
+      {
+        "type": "linkedin",
+        "url": "https://linkedin.com/in/ashapatel"
+      }
+    ],
+    "headline": null,
+    "years_experience": 7.0,
+    "skills": [
+      {
+        "name": "Python",
+        "confidence": 0.9,
+        "sources": [
+          "recruiter_csv:1"
+        ]
+      },
+      {
+        "name": "SQL",
+        "confidence": 0.9,
+        "sources": [
+          "recruiter_csv:1"
+        ]
+      },
+      {
+        "name": "Airflow",
+        "confidence": 0.9,
+        "sources": [
+          "recruiter_csv:1"
+        ]
+      },
+      {
+        "name": "dbt",
+        "confidence": 0.9,
+        "sources": [
+          "recruiter_csv:1"
+        ]
+      }
+    ],
+    "experience": [
+      {
+        "company": "Northwind Analytics",
+        "title": "Senior Data Engineer",
+        "start": null,
+        "end": null,
+        "summary": null
+      }
+    ],
+    "education": [],
+    "provenance": [
+      {
+        "field": "full_name",
+        "source": "recruiter_csv:1",
+        "method": "direct"
+      },
+      {
+        "field": "location",
+        "source": "recruiter_csv:1",
+        "method": "direct"
+      },
+      {
+        "field": "years_experience",
+        "source": "recruiter_csv:1",
+        "method": "direct"
+      },
+      {
+        "field": "emails",
+        "source": "recruiter_csv:1",
+        "method": "direct"
+      },
+      {
+        "field": "phones",
+        "source": "recruiter_csv:1",
+        "method": "direct"
+      },
+      {
+        "field": "links",
+        "source": "recruiter_csv:1",
+        "method": "direct"
+      },
+      {
+        "field": "skills",
+        "source": "recruiter_csv:1",
+        "method": "direct"
+      },
+      {
+        "field": "skills",
+        "source": "recruiter_csv:1",
+        "method": "direct"
+      },
+      {
+        "field": "skills",
+        "source": "recruiter_csv:1",
+        "method": "direct"
+      },
+      {
+        "field": "skills",
+        "source": "recruiter_csv:1",
+        "method": "direct"
+      },
+      {
+        "field": "experience",
+        "source": "recruiter_csv:1",
+        "method": "direct"
+      }
+    ],
+    "overall_confidence": 0.9
+  },
+  {
+    "candidate_id": "2ecde7c679fb0f3d",
+    "full_name": "Marcus Lee",
+    "emails": [
+      "marcus.lee@outlook.com"
+    ],
+    "phones": [],
+    "location": {
+      "city": "Austin",
+      "region": "TX",
+      "country": "US"
+    },
+    "links": [
+      {
+        "type": "linkedin",
+        "url": "https://linkedin.com/in/marcuslee"
+      }
+    ],
+    "headline": null,
+    "years_experience": 4.0,
+    "skills": [
+      {
+        "name": "Go",
+        "confidence": 0.9,
+        "sources": [
+          "recruiter_csv:2"
+        ]
+      },
+      {
+        "name": "PostgreSQL",
+        "confidence": 0.9,
+        "sources": [
+          "recruiter_csv:2"
+        ]
+      },
+      {
+        "name": "Docker",
+        "confidence": 0.9,
+        "sources": [
+          "recruiter_csv:2"
+        ]
+      }
+    ],
+    "experience": [
+      {
+        "company": "Vertex Systems",
+        "title": "Backend Engineer",
+        "start": null,
+        "end": null,
+        "summary": null
+      }
+    ],
+    "education": [],
+    "provenance": [
+      {
+        "field": "full_name",
+        "source": "recruiter_csv:2",
+        "method": "direct"
+      },
+      {
+        "field": "location",
+        "source": "recruiter_csv:2",
+        "method": "direct"
+      },
+      {
+        "field": "years_experience",
+        "source": "recruiter_csv:2",
+        "method": "direct"
+      },
+      {
+        "field": "emails",
+        "source": "recruiter_csv:2",
+        "method": "direct"
+      },
+      {
+        "field": "links",
+        "source": "recruiter_csv:2",
+        "method": "direct"
+      },
+      {
+        "field": "skills",
+        "source": "recruiter_csv:2",
+        "method": "direct"
+      },
+      {
+        "field": "skills",
+        "source": "recruiter_csv:2",
+        "method": "direct"
+      },
+      {
+        "field": "skills",
+        "source": "recruiter_csv:2",
+        "method": "direct"
+      },
+      {
+        "field": "experience",
+        "source": "recruiter_csv:2",
+        "method": "direct"
+      }
+    ],
+    "overall_confidence": 0.9
+  }
+]

@@ -1,0 +1,23 @@
+[
+  {
+    "full_name": "Asha Patel",
+    "primary_email": "asha.patel@gmail.com",
+    "skills": [
+      "Python",
+      "SQL",
+      "Airflow",
+      "dbt"
+    ],
+    "overall_confidence": 0.9
+  },
+  {
+    "full_name": "Marcus Lee",
+    "primary_email": "marcus.lee@outlook.com",
+    "skills": [
+      "Go",
+      "PostgreSQL",
+      "Docker"
+    ],
+    "overall_confidence": 0.9
+  }
+]
